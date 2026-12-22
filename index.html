@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaturaFlow – Matura 2027 bez paniki</title>
+<meta name="description" content="MaturaFlow: aplikacja i materiały do matury 2027. Codziennie krótki trening, plan do maja i informacja, gdzie uczeń traci punkty.">
+<meta property="og:title" content="MaturaFlow – Matura 2027 bez paniki">
+<meta property="og:description" content="Krótki trening codziennie, plan do maja i jasna informacja, gdzie uczeń traci punkty.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="logo.png">
+<style>
+:root{--navy:#172145;--navy2:#212d5c;--yellow:#ffc22e;--ink:#1b1f2e;--muted:#5b6275;--bg:#f6f7fb;--line:#e2e5ee}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+a{color:var(--navy2)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header.top{background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:#fff;text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:50%}
+.bar nav a{color:#fff;opacity:.85;text-decoration:none;margin-left:20px;font-size:15px}
+.hero{padding:56px 0 72px}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:0 0 18px;max-width:760px}
+.hero h1 span{color:var(--yellow)}
+.hero p{font-size:19px;max-width:640px;opacity:.9;margin:0 0 28px}
+.btn{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;padding:14px 26px;border-radius:999px;text-decoration:none;border:0;font-size:17px;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5);margin-left:10px}
+.pill{display:inline-block;background:rgba(255,194,46,.15);color:var(--yellow);border:1px solid rgba(255,194,46,.4);padding:4px 12px;border-radius:999px;font-size:14px;font-weight:700;margin-bottom:18px}
+section{padding:64px 0}
+h2{font-size:clamp(26px,3.5vw,36px);line-height:1.2;margin:0 0 12px}
+.lead{color:var(--muted);max-width:680px;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{margin:0 0 8px;font-size:19px}
+.card p{margin:0;color:var(--muted)}
+.num{width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--yellow);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.parents{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+ul.check{list-style:none;padding:0;margin:0}
+ul.check li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid var(--line)}
+ul.check li:before{content:"✓";position:absolute;left:4px;top:9px;color:var(--navy);font-weight:900;background:var(--yellow);width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px}
+.subjects{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.subjects span{background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-weight:600}
+.subjects span.soon{color:var(--muted);font-weight:500}
+.join{background:var(--navy);color:#fff;border-radius:20px;padding:40px}
+.join p{opacity:.85}
+form{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+input[type=email],select{flex:1 1 220px;padding:14px 16px;border-radius:12px;border:0;font-size:16px}
+.small{font-size:13px;opacity:.75;margin-top:12px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);margin:10px 0 0}
+footer{padding:36px 0;color:var(--muted);font-size:14px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.bar nav{display:none}.btn.ghost{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#"><img src="logo.png" alt="">MaturaFlow</a>
+    <nav><a href="#jak">Jak to działa</a><a href="#rodzice">Dla rodziców</a><a href="#pytania">Pytania</a></nav>
+  </div>
+  <div class="wrap hero">
+    <div class="pill">Matura 2027 · start w przygotowaniu</div>
+    <h1>Matura bez paniki. <span>20 minut dziennie</span> i wiesz, gdzie tracisz punkty.</h1>
+    <p>MaturaFlow to aplikacja na telefon i materiały do matury podstawowej. Krótki test pokazuje, czego brakuje, a potem codziennie dostajesz tylko te zadania, które dają najwięcej punktów.</p>
+    <a class="btn" href="#zapisy">Zapisz się na start</a><a class="btn ghost" href="#rodzice">Informacje dla rodziców</a>
+  </div>
+</header>
+
+<section id="jak">
+  <div class="wrap">
+    <h2>Jak to działa</h2>
+    <p class="lead">Bez wielogodzinnych kursów. Uczeń robi mało, ale codziennie i we właściwych miejscach.</p>
+    <div class="grid">
+      <div class="card"><div class="num">1</div><h3>Test na start</h3><p>25 minut. Wynik po działach pokazuje, gdzie są punkty do zdobycia najmniejszym wysiłkiem.</p></div>
+      <div class="card"><div class="num">2</div><h3>Plan do maja</h3><p>Aplikacja układa plan do dnia matury: około 20 minut dziennie, dopasowane do wyniku testu.</p></div>
+      <div class="card"><div class="num">3</div><h3>Wzór, potem zadania</h3><p>Każdy nowy typ zadania zaczyna się od przykładu rozwiązanego krok po kroku: co ważne, jak i dlaczego.</p></div>
+      <div class="card"><div class="num">4</div><h3>Błędy wracają</h3><p>Zadania, które poszły źle, wracają po kilku dniach, aż wejdą w nawyk. Tak traci się mniej punktów na egzaminie.</p></div>
+    </div>
+    <h3 style="margin:40px 0 6px">Przedmioty</h3>
+    <div class="subjects"><span>Matematyka – poziom podstawowy</span><span>Język polski – pisemny i ustny (76 pytań jawnych)</span><span>Język obcy</span><span class="soon">Poziom rozszerzony – później</span></div>
+  </div>
+</section>
+
+<section id="rodzice" class="parents">
+  <div class="wrap two">
+    <div>
+      <h2>Dla rodziców</h2>
+      <p class="lead">Wiemy, że to często Państwo decydują o zakupie. Oto co warto wiedzieć.</p>
+      <ul class="check">
+        <li><b>Zgodne z aktualną maturą.</b> Materiały są przygotowane pod formułę obowiązującą w 2027 roku i aktualną listę lektur.</li>
+        <li><b>Postęp widać czarno na białym.</b> Aplikacja pokazuje, które działy są opanowane, a które jeszcze nie.</li>
+        <li><b>Bez reklam i bez śledzenia.</b> Aplikacja nie wyświetla reklam i nie sprzedaje danych ucznia.</li>
+        <li><b>Jednorazowa płatność, bez abonamentu.</b> Płatność BLIK-iem, bez automatycznych odnowień.</li>
+        <li><b>Gwarancja zwrotu.</b> Dokładne warunki będą w regulaminie, opublikowanym przed startem sprzedaży.</li>
+      </ul>
+    </div>
+    <div class="card" style="background:var(--bg)">
+      <h3>Czym MaturaFlow nie jest</h3>
+      <p style="margin-bottom:12px">Nie zastępuje nauczyciela ani korepetycji, jeśli uczeń ma duże zaległości. Jest codziennym, krótkim treningiem, który pilnuje regularności i pokazuje, gdzie uciekają punkty.</p>
+      <p>MaturaFlow jest materiałem niezależnym, nie jest publikacją Centralnej Komisji Egzaminacyjnej.</p>
+    </div>
+  </div>
+</section>
+
+<section id="zapisy">
+  <div class="wrap">
+    <div class="join">
+      <h2>Zapisz się na start</h2>
+      <p>Wyślemy jedną wiadomość, gdy ruszy darmowy test i aplikacja. Bez spamu.</p>
+      <form action="https://formsubmit.co/maturaflow@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="MaturaFlow – nowy zapis na listę">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://maturaflow.github.io/dziekujemy.html">
+        <input type="text" name="_honey" style="display:none">
+        <input type="email" name="email" placeholder="Twój e-mail" required>
+        <select name="kto" required>
+          <option value="">Jestem…</option>
+          <option>Maturzystą / maturzystką</option>
+          <option>Rodzicem</option>
+          <option>Nauczycielem</option>
+        </select>
+        <button class="btn" type="submit">Zapisz mnie</button>
+      </form>
+      <p class="small">Zapisując się, zgadzasz się na jedną wiadomość o starcie MaturaFlow. Adres wykorzystamy tylko w tym celu i usuniemy go na Twoją prośbę: maturaflow@gmail.com.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pytania" style="padding-top:0">
+  <div class="wrap">
+    <h2>Pytania</h2>
+    <details><summary>Kiedy start?</summary><p>Darmowy test ruszy w styczniu 2027. Osoby zapisane na listę dowiedzą się pierwsze.</p></details>
+    <details><summary>Czy trzeba coś instalować?</summary><p>Nie. Aplikacja działa w przeglądarce telefonu i można ją dodać do ekranu głównego jednym kliknięciem, bez sklepu z aplikacjami.</p></details>
+    <details><summary>Ile to kosztuje?</summary><p>Test i codzienne zadanie są za darmo. Cenę pełnego pakietu podamy w dniu startu, z jednorazową płatnością, bez abonamentu.</p></details>
+    <details><summary>Czy to na pewno aktualne pod maturę 2027?</summary><p>Tak. Materiały uwzględniają zmiany w liście lektur z 2024 roku i aktualne zasady oceniania.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 MaturaFlow · Kontakt: <a href="mailto:maturaflow@gmail.com">maturaflow@gmail.com</a> · <a href="https://www.instagram.com/maturaflow/">Instagram</a> · <a href="https://www.tiktok.com/@matura.flow">TikTok</a></div>
+</footer>
+</body>
+</html>
